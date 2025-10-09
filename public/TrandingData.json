@@ -1,6 +1,6 @@
 [
   {
-    "image": "../src/assets/demo-app(1).webp",
+    "image": "https://i.ibb.co.com/GbDQhzZ/demo-app-1.webp",
     "title": "SnapPic",
     "companyName": "PixelWorks Inc.",
     "id": 101,
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(2).webp",
+    "image": "https://i.ibb.co.com/MyMZjM2L/demo-app-2.webp",
     "title": "TaskMate",
     "companyName": "Prodify Labs",
     "id": 102,
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(3).webp",
+    "image": "https://i.ibb.co.com/pjv0Tkkk/demo-app-3.webp",
     "title": "FitFlex",
     "companyName": "ActiveMind Studios",
     "id": 103,
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(4).webp",
+    "image": "https://i.ibb.co.com/VpgxmpHG/demo-app-4.webp",
     "title": "NewsPulse",
     "companyName": "GlobalNet Media",
     "id": 104,
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(5).webp",
+    "image": "https://i.ibb.co.com/qY3pdK9c/demo-app-5.webp",
     "title": "CookEase",
     "companyName": "FlavorTech",
     "id": 105,
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(6).webp",
+    "image": "https://i.ibb.co.com/GrHFkhz/demo-app-6.webp",
     "title": "Learnify",
     "companyName": "Edutech Solutions",
     "id": 106,
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(1).webp",
+    "image": "https://i.ibb.co.com/GbDQhzZ/demo-app-1.webp",
     "title": "TuneWave",
     "companyName": "Melody Labs",
     "id": 107,
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "image": "../src/assets/demo-app(2).webp",
+    "image": "https://i.ibb.co.com/MyMZjM2L/demo-app-2.webp",
     "title": "TravelGo",
     "companyName": "Skyline Travels",
     "id": 108,
