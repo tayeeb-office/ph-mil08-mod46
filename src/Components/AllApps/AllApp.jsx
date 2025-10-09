@@ -5,10 +5,11 @@ import { Link } from 'react-router';
 
 const AllApp = ({data}) => {
 
-    const {image, title, ratingAvg, downloads  }= data;
+    const {image, title,id, ratingAvg, downloads  }= data;
+    
 
     return (
-        <Link >
+        <Link to={`/details/${id}`}>
 
             <div className='mb-[16px]'>
                             <div className="card bg-base-100 w-[320px] shadow-sm">

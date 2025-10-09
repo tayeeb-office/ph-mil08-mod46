@@ -1,8 +1,9 @@
 import React, { Suspense } from 'react';
 import TrendApp from '../../../../draft/src/Components/Trending/TrendApp';
 import Loading from '../Loading'
+import { Link } from 'react-router';
 
-const TrandingApps = ({AllData}) => {
+const TrandingApps = ({AllTrendData}) => {
     
 
     return (
@@ -14,7 +15,7 @@ const TrandingApps = ({AllData}) => {
 
                         <div className=' w-[350px] md:w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-2'>
                             {
-                            AllData.map( (data) => <TrendApp data={data} key={data.id}></TrendApp> )
+                            AllTrendData.map( (data) => <TrendApp data={data} key={data.id}></TrendApp> )
                             }
                         </div>
 
@@ -22,7 +23,7 @@ const TrandingApps = ({AllData}) => {
         
                     <div className='mx-auto text-center py-[40px]'>
         
-                            <button className="btn btn-primary bg-gradient-to-br from-[#632EE3] to-[#9F62F2] text-center">Show All</button>
+                            <button className="btn btn-primary bg-gradient-to-br from-[#632EE3] to-[#9F62F2] text-center"><Link to={'/allapps'}>Show All</Link></button>
                     
         
                     </div>

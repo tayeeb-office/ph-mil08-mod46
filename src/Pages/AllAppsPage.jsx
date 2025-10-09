@@ -4,11 +4,11 @@ import AllApps from '../Components/AllApps/AllApps';
 
 const AllAppsPage = () => {
 
-    const AllData = useLoaderData();
+    const AllAppsData = useLoaderData();
 
     return (
         <div>
-            <AllApps AllData={AllData} ></AllApps>
+            <AllApps AllAppsData={AllAppsData} ></AllApps>
         </div>
     );
 };

@@ -1,15 +1,12 @@
 import React from 'react';
 import { FaArrowDown } from "react-icons/fa";
 import { MdOutlineStar } from "react-icons/md";
-import { Link } from 'react-router';
 
 const TrendingApp = ({data}) => {
 
-    const {image, title,id, ratingAvg, downloads}= data;
+    const {image, title, ratingAvg, downloads}= data;
 
     return (
-        <Link to={`/appdetails/${id}`}>
-        
             <div className='mb-[16px]'>
                     <div className="card bg-base-100 w-[320px] shadow-sm">
                         <figure>
@@ -26,8 +23,7 @@ const TrendingApp = ({data}) => {
                         </div>
                     </div>
             </div>
-
-        </Link>
+    
     );
 };
 

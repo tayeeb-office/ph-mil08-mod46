@@ -16,8 +16,8 @@ const Navbar = () => {
                             tabIndex={0}
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                             <li><NavLink to={'/'}>Home</NavLink></li>
-                            <li><a>Apps</a></li>
-                            <li><a>Installation</a></li>
+                            <li><Link to={'/allapps'}>Apps</Link></li>
+                            <li><Link to={'/installedapps'}>Installation</Link></li>
                             
                         </ul>
                     </div>
@@ -26,12 +26,12 @@ const Navbar = () => {
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">
                         <li><Link to={'/'}>Home</Link></li>
-                        <li><a>Apps</a></li>
-                        <li><a>Installation</a></li>
+                        <li><Link to={'/allapps'}>Apps</Link></li>
+                        <li><Link to={'/installedapps'}>Installation</Link></li>
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a className="btn btn-primary bg-gradient-to-br from-[#632EE3] to-[#9F62F2] mr-[10px] md:mr-[80px]"><FaGithub />Contribute</a>
+                    <a href='https://github.com/tayeeb-office/ph-mil08-mod46' className="btn btn-primary bg-gradient-to-br from-[#632EE3] to-[#9F62F2] mr-[10px] md:mr-[80px]"><FaGithub />Contribute</a>
                 </div>
             </div>
         </div>

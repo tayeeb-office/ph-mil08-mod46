@@ -10,7 +10,7 @@ const Hero = () => {
                     <p className='font-semibold text-[40px] md:text-[72px] text-center'>We Build <br />  <span className='text-transparent bg-clip-text bg-gradient-to-br from-[#632EE3] to-[#9F62F2]'>Productive</span> Apps</p>
                     <p className='text-[#627382] text-center mx-auto w-[360px] md:w-full mt-[16px]'>At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                     <div className='mt-[40px] mx-auto text-center'>
-                        <button className="btn"> <IoLogoGooglePlaystore />Google Play</button>
+                        <button  className="btn"> <IoLogoGooglePlaystore />Google Play</button>
                         <button className="btn"><FaAppStoreIos /> App Store</button>
                     </div>
                     <img className='w-[350px] md:w-[780px] mx-auto mt-[40px]' src={Heroimg} alt="HeroImage" />

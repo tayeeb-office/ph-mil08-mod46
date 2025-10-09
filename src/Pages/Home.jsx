@@ -5,12 +5,12 @@ import { useLoaderData } from 'react-router';
 
 const Home = () => {
 
-    const AllData = useLoaderData();
+    const AllTrendData = useLoaderData();
 
     return (
         <div>
             <Hero></Hero>
-            <TrandingApps AllData={AllData} ></TrandingApps>
+            <TrandingApps AllTrendData={AllTrendData} ></TrandingApps>
         </div>
     );
 };
