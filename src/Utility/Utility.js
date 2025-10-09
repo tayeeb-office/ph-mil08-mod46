@@ -1,3 +1,4 @@
+import { ToastContainer,toast } from 'react-toastify';
 
 
 export const HandelInstallation = (AppID) => {
@@ -5,8 +6,7 @@ export const HandelInstallation = (AppID) => {
         const storedData = JSON.parse(localStorage.getItem("installList")) || [];
 
         if (storedData.includes(AppID)) {
-            alert("This app is already installed!");
-            console.log("Duplicate install attempt:", AppID);
+            toast("This app is already installed!");
             return;
         }
 
@@ -14,6 +14,7 @@ export const HandelInstallation = (AppID) => {
             
 
         storedData.push(AppID);
+        toast("App Installed!");
 
   
         localStorage.setItem("installList", JSON.stringify(storedData));

@@ -4,6 +4,7 @@ import Ratings from '../assets/icon-ratings.png'
 import Reviews from '../assets/icon-review.png'
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
 import  {HandelInstallation} from '../Utility/Utility';
+import { ToastContainer } from 'react-toastify';
 
 const AppDetails = ({ AllData, id }) => {
 
@@ -51,6 +52,7 @@ const AppDetails = ({ AllData, id }) => {
                         </div>
                         <div className='ml-[25px]'>
                             <button onClick={() => InstallHandel(AppID)}  disabled={isInstalled} className=" btn btn-accent text-white text-[20px]">Install Now ({size} MB)</button>
+                        <ToastContainer />
                         </div>
                     </div>
                 </div>

@@ -1,7 +1,7 @@
 import React, { Suspense, useState, useEffect } from 'react';
-import Loading from '../Loading'
 import InstalledApp from './InstalledApp';
 import { FaAngleDown } from "react-icons/fa";
+import { ToastContainer, toast } from 'react-toastify';
 
 const InstalledApps = ({ InstalledAppsData }) => {
 
@@ -18,6 +18,7 @@ const InstalledApps = ({ InstalledAppsData }) => {
         const updatedID = storedID.filter(id => id !== AppID);
         localStorage.setItem("installList", JSON.stringify(updatedID));
         setInstalledApps(update => update.filter(app => app.id !== AppID));
+        toast("App Uninstalled");
 
     }
 
@@ -49,7 +50,7 @@ const InstalledApps = ({ InstalledAppsData }) => {
 
                 </div>
 
-                <Suspense fallback={<Loading></Loading>}>
+                <Suspense fallback={<span className="loading loading-spinner text-primary"></span>}>
 
                     <div className=' w-[350px] md:w-[1300px] mx-auto pb-[80px] ' >
                         {
@@ -58,6 +59,7 @@ const InstalledApps = ({ InstalledAppsData }) => {
                     </div>
 
                 </Suspense>
+                <ToastContainer />
 
             </div>
         );

@@ -1,16 +1,19 @@
-import React, { Suspense } from 'react';
+import React from 'react';
 import Navbar from '../Components/Navbar';
-import { Outlet } from 'react-router-dom';
+import { Outlet, useNavigation } from 'react-router-dom';
 import Footer from '../Components/Footer';
-import Loading from '../Components/Loading'
 
 const Root = () => {
+
+const nav = useNavigation();
+  const isBusy = nav.state === 'loading' || nav.state === 'submitting';
+
     return (
         <div className='inter'>
             <Navbar></Navbar>
-            <Suspense fallback={<Loading></Loading>}>
-                <Outlet></Outlet>
-            </Suspense>
+                 {isBusy ? (<div className="min-h-[40vh] flex items-center justify-center">
+                                <span className="loading loading-spinner loading-lg text-primary" />
+                           </div>) : ( <Outlet />)}
             <Footer></Footer>
         </div>
     );

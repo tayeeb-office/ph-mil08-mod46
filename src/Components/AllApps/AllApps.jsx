@@ -1,6 +1,5 @@
 import React, { Suspense, useState } from 'react';
 import AllApp from './AllApp';
-import Loading from '../Loading'
 
 const AllApps = ({ AllAppsData }) => {
 
@@ -39,7 +38,7 @@ const AllApps = ({ AllAppsData }) => {
 
             </div>
 
-            <Suspense fallback={<Loading></Loading>} >
+            <Suspense fallback={<span className="loading loading-spinner text-primary"></span>} >
 
                 <div className=' w-[350px] md:w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-2 pb-[40px]'>
                     {

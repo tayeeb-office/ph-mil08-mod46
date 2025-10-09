@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaArrowDown } from "react-icons/fa";
 import { MdOutlineStar } from "react-icons/md";
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
 
 const AllApp = ({data}) => {
 

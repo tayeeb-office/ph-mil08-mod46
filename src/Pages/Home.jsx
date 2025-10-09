@@ -1,7 +1,7 @@
 import React from 'react';
-import Hero from '../../../draft/src/Components/Hero/Hero';
+import Hero from '../Components/Hero';
 import TrandingApps from '../Components/Trandings/TrandingApps';
-import { useLoaderData } from 'react-router';
+import { useLoaderData } from 'react-router-dom';
 
 const Home = () => {
 

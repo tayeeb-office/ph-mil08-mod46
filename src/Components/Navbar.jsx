@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaGithub } from "react-icons/fa";
 import logo from '../assets/logo.png';
-import { Link, NavLink } from "react-router";
+import { Link, NavLink } from "react-router-dom";
 
 const Navbar = () => {
     return (
@@ -16,8 +16,8 @@ const Navbar = () => {
                             tabIndex={0}
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                             <li><NavLink to={'/'}>Home</NavLink></li>
-                            <li><Link to={'/allapps'}>Apps</Link></li>
-                            <li><Link to={'/installedapps'}>Installation</Link></li>
+                            <li><NavLink to={'/allapps'}>Apps</NavLink></li>
+                            <li><NavLink to={'/installedapps'}>Installation</NavLink></li>
                             
                         </ul>
                     </div>
@@ -25,9 +25,9 @@ const Navbar = () => {
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">
-                        <li><Link to={'/'}>Home</Link></li>
-                        <li><Link to={'/allapps'}>Apps</Link></li>
-                        <li><Link to={'/installedapps'}>Installation</Link></li>
+                        <li><NavLink to={'/'}>Home</NavLink></li>
+                        <li><NavLink to={'/allapps'}>Apps</NavLink></li>
+                        <li><NavLink to={'/installedapps'}>Installation</NavLink></li>
                     </ul>
                 </div>
                 <div className="navbar-end">

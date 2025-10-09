@@ -1,7 +1,6 @@
 import React, { Suspense } from 'react';
 import TrendApp from '../../../../draft/src/Components/Trending/TrendApp';
-import Loading from '../Loading'
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
 
 const TrandingApps = ({AllTrendData}) => {
     
@@ -11,7 +10,7 @@ const TrandingApps = ({AllTrendData}) => {
                     <p className='font-bold text-[48px] text-center pt-[80px] pb-[16px]'>Trending Apps</p>
                     <p className='text-[#627382] text-center pb-[40px] w-[350px] md:w-full mx-auto'>Explore All Trending Apps on the Market developed by us</p>
                     
-                    <Suspense fallback={<Loading></Loading>}>
+                    <Suspense fallback={<span className="loading loading-spinner text-primary"></span>}>
 
                         <div className=' w-[350px] md:w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-2'>
                             {

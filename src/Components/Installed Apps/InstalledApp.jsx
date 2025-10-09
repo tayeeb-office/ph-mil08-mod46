@@ -7,12 +7,6 @@ const InstalledApp = ({ data, removeApp }) => {
 
     const { image, title, ratingAvg, downloads, size, id } = data;
 
-    const UnInstallHandel = (id) => {
-        const installedIDs = JSON.parse(localStorage.getItem("installList"));
-        const updatedIDs = installedIDs.filter(ID => ID !== id);
-        localStorage.setItem("installList", JSON.stringify(updatedIDs));
-    }
-
 
     return (
         <div className='bg-white'>
@@ -33,8 +27,9 @@ const InstalledApp = ({ data, removeApp }) => {
                         </div>
                     </div>
 
-                    <button onClick={() => removeApp(id)} class="btn btn-accent text-[white]">Uninstall</button>
+                    <button onClick={() => removeApp(id)} className="btn btn-accent text-[white]">Uninstall</button>
                 </div>
+                
 
             </div>
         </div>
