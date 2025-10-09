@@ -1,16 +1,31 @@
-# React + Vite
+# HERO.IO – Productive Apps Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Description
+HERO.IO is a React-based web application that showcases trending applications, detailed app information, and allows users to install/uninstall apps in a simulated environment.  
+The project demonstrates modern React Router features such as loaders, dynamic routes, and error boundaries. It also includes custom components for navigation, search, filtering, sorting, and interactive charts to visualize app data.  
 
-Currently, two official plugins are available:
+Key features:
+- 🔍 Search through all applications  
+- 📊 View app details with ratings, downloads, and reviews  
+- 📈 Interactive charts using Recharts  
+- 📥 Install/uninstall apps with localStorage persistence  
+- ⚡ Sorting installed apps by size  
+- 🧭 Error handling with a custom 404 page  
+- 🎨 Responsive design with Tailwind CSS & daisyUI  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠️ Technologies Used
+- **React 18** – Component-based UI  
+- **React Router v6** – Routing, loaders, error boundaries  
+- **Tailwind CSS** – Utility-first styling  
+- **daisyUI** – Pre-styled UI components (spinners, buttons, navbars)  
+- **Recharts** – Data visualization (bar charts for ratings)  
+- **React Icons** – Iconography (GitHub, social icons, etc.)  
+- **React Toastify** – Toast notifications for installs/uninstalls  
+- **LocalStorage API** – Persistent storage of installed apps  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+1. Repository Link : https://github.com/tayeeb-office/ph-mil08-mod46.git
