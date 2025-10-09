@@ -11,6 +11,8 @@ const AllApp = ({data}) => {
     return (
         <Link to={`/details/${id}`}>
 
+            
+
             <div className='mb-[16px]'>
                             <div className="card bg-base-100 w-[320px] shadow-sm">
                                 <figure>
